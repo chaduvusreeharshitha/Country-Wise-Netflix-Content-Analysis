@@ -72,7 +72,7 @@ Created visualizations to understand country-wise Netflix content distribution:
 - Compared content availability across countries.
 - Interpreted geographical content distribution using visualizations.
 
-## 📊 Visualizations
+##  Visualizations
 
 The project includes:
 
@@ -95,11 +95,3 @@ Through this project, I gained practical experience in:
 ##  Conclusion
 
 This project demonstrates how Python can be used to analyze geographical content distribution and identify country-wise patterns in Netflix data. It helped strengthen my understanding of data manipulation, aggregation, visualization, and analytical thinking.
-
----
-
-**Internship:** Data Analysis Using Python  
-**Organization:** Auspify Technologies  
-**Task:** Task 3 – Country-Wise Netflix Content Analysis
-
-#Python #DataAnalysis #Pandas #DataVisualization #Netflix #Matplotlib #Seaborn
